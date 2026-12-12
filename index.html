@@ -153,7 +153,7 @@ return nav(['']) + `<div class="home-stage"><header class="hero"><div class="fra
 ${D.img.portrait?`<div class="home-portrait"><img src="${D.img.portrait}" alt="${e(D.seo.person)} - ${e(D.site.role)}"></div>`:''}</header>
 <div class="strip"><div class="wrap">${['iletisim','gayrimenkuller','projeler','rehber'].map((h,i)=>`<a href="/${h}">${e(s.strip[i])}</a>`).join('')}</div></div>
 <div class="quote" style="${qb}"><h2>${e(s.qTitle)}</h2><p>${e(s.qSub)}</p><div class="sig">${e(s.sig)}</div></div></div>
-${feat()}<section class="blk"><div class="wrap"><h2 class="t">Rehberden Son Yazılar</h2><div class="grid">${[...D.articles].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(card).join('')}</div></div></section>`+foot()}
+${feat()}<section class="blk"><div class="wrap"><div class="feat"><div class="fi"><span class="cat">19–20 ARALIK 2026 · ACARKENT</span><h2 class="serif" style="font-size:30px;font-weight:400;margin:8px 0">Yalı Kartal Lansman Günleri</h2><p style="color:var(--mu)">Kıbrıs, Uludağ ve Kartalkaya tatil hediyeleri hakkında bilgi alın.</p><div class="btns"><a class="btn gold" href="/rehber/yali-kartal-lansman-gunleri/">Lansman Duyurusunu İncele →</a></div></div></div></div></section><section class="blk"><div class="wrap"><h2 class="t">Rehberden Son Yazılar</h2><div class="grid">${[...D.articles].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).map(card).join('')}</div></div></section>`+foot()}
 function list(title,items,fn){return nav([location.pathname.split('/')[1]||'']).replace('','')+`<main class="page"><div class="wrap"><h1 class="serif">${title}</h1><div class="grid">${items.map(fn).join('')||'<p>Henüz içerik yok.</p>'}</div></div></main>`+foot()}
 function view(){const r=route(),k=r[0];
 if(k==='admin')return admin();
